@@ -15,6 +15,6 @@
 - 手元（python -m http.server で public を配信）で 390・768・1440px を撮って目で見た。帯は長方形で、字の端はどこからものぞかない。
 
 ### 残り
-- **公開はまだ。** 山賀さんの確認後に Cloudflare Pages（sumikeshi-jp）へ公開する。
+- **2026-12-17 公開済み**（山賀さんの確認後。`wrangler pages deploy public --project-name sumikeshi-jp --branch main`）。公開後のページを 390・1440px で撮り、帯が長方形で字がのぞかないのを確かめた。
 - AI お断りの検査（`ai_guard.py public --check`）は × 14 件。HTML の meta（noai・tdm-reservation）が元から無い（今回の変更とは無関係。robots.txt と _headers はそのまま）。直すかは別に決める。
 - 本文の「画像／PDF」「個人番号・住所・／氏名」など、見本の外の説明文は文節の区切りを入れていない（「・」の後ろの折れは許容）。
